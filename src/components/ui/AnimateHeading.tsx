@@ -45,7 +45,7 @@ const AnimatedHeading: React.FC<AnimatedHeadingProps> = ({
       const splits: SplitText[] = [];
       const chars: HTMLElement[] = [];
       root.querySelectorAll<HTMLElement>('.ah-word').forEach((wordEl) => {
-        const split = SplitText.create(wordEl, {
+        const split = SplitText?.create(wordEl, {
           type: 'chars',
           charsClass: 'ah-char',
         });

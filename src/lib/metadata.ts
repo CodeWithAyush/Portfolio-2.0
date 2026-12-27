@@ -2,13 +2,13 @@ import { Metadata } from 'next';
 
 export const siteMetadata: Metadata = {
   title: {
-    default: 'Aitezaz Sikandar - Full Stack Developer',
-    template: '%s | Aitezaz Sikandar',
+    default: 'Ayush Sengar - Full Stack Developer',
+    template: '%s | Ayush Sengar',
   },
   description:
     'Web developer specializing in React, Next.js, and MERN Stack development. Building fast, scalable, and user-focused web applications.',
   keywords: [
-    'Aitezaz Sikandar',
+    'Ayush Sengar',
     'Web Developer',
     'Frontend Developer',
     'Full Stack Developer',
@@ -20,10 +20,10 @@ export const siteMetadata: Metadata = {
   ],
   authors: [
     {
-      name: 'Aitezaz Sikandar Khan',
+      name: 'Ayush Sengar Khan',
     },
   ],
-  creator: 'Aitezaz Sikandar',
+  creator: 'Ayush Sengar',
   metadataBase: new URL('https://aitezaz.xyz'),
   alternates: {
     canonical: './',
@@ -32,26 +32,26 @@ export const siteMetadata: Metadata = {
     icon: '/logo.webp',
   },
   openGraph: {
-    title: 'Aitezaz Sikandar - Full Stack Developer',
+    title: 'Ayush Sengar - Full Stack Developer',
     description:
-      'Portfolio of Aitezaz Sikandar, Full Stack Developer specializing in MERN stack, Next.js, and polished web experiences.',
+      'Portfolio of Ayush Sengar, Full Stack Developer specializing in MERN stack, Next.js, and polished web experiences.',
     url: 'https://aitezaz.xyz',
-    siteName: 'Aitezaz Sikandar Portfolio',
+    siteName: 'Ayush Sengar Portfolio',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Aitezaz Sikandar - Full Stack Developer',
+        alt: 'Ayush Sengar - Full Stack Developer',
       },
     ],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Aitezaz Sikandar - Full Stack Developer',
+    title: 'Ayush Sengar - Full Stack Developer',
     description:
-      'Portfolio of Aitezaz Sikandar, Full Stack Developer specializing in MERN stack, Next.js, and polished web experiences.',
+      'Portfolio of Ayush Sengar, Full Stack Developer specializing in MERN stack, Next.js, and polished web experiences.',
     images: ['/og-image.png'],
   },
   robots: {

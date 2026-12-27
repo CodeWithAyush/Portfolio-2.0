@@ -113,7 +113,7 @@ const HomeBanner = () => {
     splitsRef.current.forEach((s) => s.revert());
     splitsRef.current = [];
     lines.forEach((line) => {
-      const split = SplitText.create(line, { type: 'chars', charsClass: 'hero-char' });
+      const split = SplitText?.create(line, { type: 'chars', charsClass: 'hero-char' });
       splitsRef.current.push(split);
       chars.push(...(split.chars as HTMLElement[]));
     });
@@ -175,9 +175,9 @@ const HomeBanner = () => {
     splitsRef.current.forEach((s) => s.revert());
     splitsRef.current = [];
     lines.forEach((line) => {
-      const split = SplitText.create(line, { type: 'chars', charsClass: 'hero-char' });
+      const split = SplitText?.create(line, { type: 'chars', charsClass: 'hero-char' });
       splitsRef.current.push(split);
-      chars.push(...(split.chars as HTMLElement[]));
+      chars.push(...(split?.chars as HTMLElement[]));
     });
 
     gsap.set(chars, {
@@ -280,13 +280,13 @@ const HomeBanner = () => {
                 data-hero-line
                 className="block font-display font-black uppercase text-hero tracking-tight"
               >
-                AITEZAZ
+                AYUSH
               </span>
               <span
                 data-hero-line
                 className="serif-accent block text-hero-sm leading-[0.85] md:ml-[14vw]"
               >
-                sikandar
+                Sengar
               </span>
             </span>
           </h1>
@@ -324,8 +324,8 @@ const HomeBanner = () => {
                 variant="light"
               />
               <AnimatedButton
-                onClick={() => window.open('/01_aitezaz_resume.pdf', '_blank')}
-                topText="RESUME"
+                onClick={() => window.open('/Ayush_Sengar_Resume.pdf', '_blank')}
+                topText="DOSSIER"
                 bottomText="DOWNLOAD →"
                 variant="outline"
               />

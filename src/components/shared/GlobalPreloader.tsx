@@ -4,11 +4,11 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, Variants } from 'framer-motion';
 
 export const preloaderWords = [
-  'السلام علیکم',
+  'ようこそ',
   'नमस्ते',
   'Hola',
-  'مرحباً',
-  'په خیر راغلي',
+  'Ciao',
+  'Aloha',
   'Welcome',
 ];
 

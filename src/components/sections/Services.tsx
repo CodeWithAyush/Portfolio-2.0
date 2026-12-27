@@ -37,40 +37,53 @@ const Services = () => {
     "I specialize in building full-stack web applications that are fast, reliable, and user-friendly. With a solid foundation in both frontend and backend technologies, I help bring ideas to life whether it's for a business, a startup, or a product team.";
 
   const services = [
-    {
-      id: '01',
-      title: 'Full Stack Development',
-      description:
-        'End-to-end development of modern web applications, covering everything from frontend interfaces to backend APIs. I build complete, maintainable, and scalable systems using the MERN stack and modern tooling.',
-      items: [
-        'MERN Stack (MongoDB, Express.js, React, Node.js)',
-        'REST APIs & Integration',
-        'Authentication & Authorization',
-      ],
-    },
-    {
-      id: '02',
-      title: 'Frontend Development',
-      description:
-        'Crafting responsive, accessible, and elegant interfaces that deliver exceptional user experiences. I focus on clarity, performance, and seamless interaction across devices.',
-      items: [
-        'React, Next.js, TailwindCSS, GSAP',
-        'Optimized Rendering & Animations',
-        'Figma to Code Implementation',
-      ],
-    },
-    {
-      id: '03',
-      title: 'Optimization & Performance',
-      description:
-        'Optimizing codebases, APIs, and assets for speed, scalability, and maintainability. I ensure your applications run efficiently with best practices in caching, SEO, and deployment.',
-      items: [
-        'Performance Tuning & Code Refactoring',
-        'SEO & Accessibility Optimization',
-        'Deployment (Vercel, AWS, Docker)',
-      ],
-    },
-  ];
+  {
+    id: '01',
+    title: 'Full Stack Development',
+    description:
+      'End-to-end development of modern web applications, covering everything from frontend interfaces to backend APIs. I build complete, maintainable, and scalable systems using the MERN stack and modern tooling.',
+    items: [
+      'MERN Stack (MongoDB, Express.js, React, Node.js)',
+      'REST APIs & Integration',
+      'Authentication & Authorization',
+    ],
+  },
+  {
+    id: '02',
+    title: 'Frontend Development',
+    description:
+      'Crafting responsive, accessible, and elegant interfaces that feel effortless to use. I care about clarity, performance, and the small details that make an interaction feel right.',
+    items: [
+      'React, Next.js, Gatsby.js, TailwindCSS, GSAP',
+      'Optimized Rendering & Animations',
+      'Figma to Code Implementation',
+    ],
+  },
+  {
+    id: '03',
+    title: 'Enterprise CMS & Content Architecture',
+    description:
+      'Building and migrating scalable, content-driven web platforms for global teams. I structure modular content models, manage multilingual workflows, and connect headless or enterprise CMS platforms directly to fast frontend builds.',
+    items: [
+      'Headless CMS (Contentstack & Contentful)',
+      'Enterprise CMS Migrations (SDL Tridion & Drupal)',
+      'GraphQL Data Fetching & SSG (Gatsby.js)',
+    ],
+  },
+  {
+    id: '04',
+    title: 'Optimization & Performance',
+    description:
+      'Optimizing codebases, APIs, and assets for speed, scalability, and maintainability. I ensure your applications run efficiently with best practices in caching, SEO, and deployment.',
+    items: [
+      'Performance Tuning & Code Refactoring',
+      'SEO & Accessibility Optimization',
+      'Deployment (Vercel, AWS, Netlify)',
+    ],
+  },
+];
+
+
 
   return (
     <section

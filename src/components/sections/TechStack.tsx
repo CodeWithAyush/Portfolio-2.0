@@ -14,6 +14,8 @@ const STACK_SECTIONS = [
       { name: 'JavaScript', icon: '/Services/js.png' },
       { name: 'React', icon: '/Services/react.png' },
       { name: 'Next.js', icon: '/Services/next.webp' },
+      { name: 'Gatsby.js', icon: '/Services/gatsby.svg' },
+      { name: 'Vite.js', icon: '/Services/vite.svg' },
       { name: 'Tailwind CSS', icon: '/Services/tailwind.png' },
       { name: 'Bootstrap', icon: '/Services/bootstrap.svg' },
       { name: 'Redux', icon: '/Services/redux.png' },
@@ -31,19 +33,25 @@ const STACK_SECTIONS = [
   },
   {
     id: 'database',
-    title: 'DATABASE',
+    title: 'DATABASE & CMS',
     technologies: [
       { name: 'MongoDB', icon: '/Services/mongodb.svg' },
       { name: 'MySQL', icon: '/Services/mysql.svg' },
+      { name: 'Contentful', icon: '/Services/contentful.svg' },
+      { name: 'SDL Tridion', icon: '/Services/sdl.jpeg' },
+      { name: 'Contentstack', icon: '/Services/contentstack.png' },
+      { name: 'Wordpress', icon: '/Services/wordpress.svg' },
+      { name: 'Drupal', icon: '/Services/drupal.png' },
     ],
   },
+
   {
-    id: 'tools',
-    title: 'TOOLS',
-    technologies: [
-      { name: 'Git', icon: '/Services/git.png' },
-      { name: 'AWS', icon: '/Services/aws.webp' },
-      { name: 'Docker', icon: '/Services/docker.svg' },
+  id: 'tools',
+  title: 'TOOLS',
+  technologies: [
+    { name: 'Git', icon: '/Services/git.png' },
+    { name: 'AWS', icon: '/Services/aws.webp' },
+    // { name: 'Docker', icon: '/Services/docker.svg' },
       { name: 'Postman', icon: '/Services/postman-icon.svg' },
       { name: 'Figma', icon: '/Services/figma.png' },
     ],
@@ -158,7 +166,7 @@ const TechStack = () => {
                         alt={tech.name}
                         width={40}
                         height={40}
-                        className="w-auto h-auto object-contain"
+                        className="w-full h-full aspect-auto object-contain"
                       />
                     </div>
                     <p className="text-sm sm:text-base font-mono font-bold text-cream">
@@ -176,3 +184,5 @@ const TechStack = () => {
 };
 
 export default TechStack;
+
+

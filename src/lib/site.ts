@@ -1,13 +1,13 @@
 export const site = {
-  name: 'Aitezaz Sikandar',
-  firstName: 'Aitezaz',
-  lastName: 'Sikandar',
-  handle: 'aitezazdev',
-  brand: 'aitezaz.dev',
-  email: 'aitezazsikandar@gmail.com',
-  location: 'Pakistan',
-  timeZone: 'Asia/Karachi',
-  timeZoneLabel: 'PKT',
+  name: 'Ayush Sengar',
+  firstName: 'Ayush',
+  lastName: 'Sengar',
+  handle: 'ayushdev',
+  brand: 'ayush.dev',
+  email: 'ayushsengar6@gmail.com',
+  location: 'India',
+  timeZone: 'Asia/New Dehli',
+  timeZoneLabel: 'IST',
   url: 'https://aitezaz.xyz',
   tagline: 'Full Stack Developer crafting fast, expressive web experiences.',
   roles: [
@@ -21,10 +21,10 @@ export const site = {
 export type SocialKey = 'github' | 'linkedin' | 'instagram' | 'source';
 
 export const socials: Record<SocialKey, { label: string; href: string }> = {
-  github: { label: 'GitHub', href: 'https://github.com/aitezazdev' },
-  linkedin: { label: 'Linkedin', href: 'https://linkedin.com/in/aitezaz-sikandar' },
-  instagram: { label: 'Instagram', href: 'https://instagram.com/ur_zaz' },
-  source: { label: 'Source Code', href: 'https://github.com/aitezazdev/Portfolio' },
+  github: { label: 'GitHub', href: 'https://github.com/CodeWithAyush/' },
+  linkedin: { label: 'Linkedin', href: 'https://www.linkedin.com/in/ayush-sengar-a63856166/' },
+  instagram: { label: 'Instagram', href: 'https://www.instagram.com/iayushsengar/' },
+  source: { label: 'Source Code', href: 'https://github.com/CodeWithAyush/Portfolio-2.0.git' },
 };
 
 export const socialList: Array<{ label: string; href: string }> = [
