@@ -143,7 +143,7 @@ const NavbarBrand: React.FC<NavbarBrandProps> = ({ logoRef, handleLinkClick }) =
               dev
             </span>
             <span className="absolute left-0 ps-1.5 transition-transform duration-500 ease-in-expo translate-x-full group-hover:translate-x-0 inline-block">
-              sikandar
+              sengar
             </span>
           </span>
         </div>

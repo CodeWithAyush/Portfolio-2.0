@@ -24,7 +24,7 @@ export const siteMetadata: Metadata = {
     },
   ],
   creator: 'Ayush Sengar',
-  metadataBase: new URL('https://aitezaz.xyz'),
+  metadataBase: new URL('https://ayushsengardev.vercel.app/'),
   alternates: {
     canonical: './',
   },
@@ -35,7 +35,7 @@ export const siteMetadata: Metadata = {
     title: 'Ayush Sengar - Full Stack Developer',
     description:
       'Portfolio of Ayush Sengar, Full Stack Developer specializing in MERN stack, Next.js, and polished web experiences.',
-    url: 'https://aitezaz.xyz',
+    url: 'https://ayushsengardev.vercel.app/',
     siteName: 'Ayush Sengar Portfolio',
     images: [
       {

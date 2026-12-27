@@ -3,8 +3,8 @@
  * Copyright (c) 2026 Ayush Sengar. All rights reserved.
  * Licensed under the MIT License. See LICENSE in the project root for license information.
  * Project: Portfolio
- * Author: Ayush Sengar (ayushdev)
- * Website: https://ayush.xyz
+ * Author: Ayush Sengar (ayushsengardev)
+ * Website: https://ayushsengardev.vercel.app/
  */
 
 'use client';

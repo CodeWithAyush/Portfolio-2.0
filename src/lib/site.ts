@@ -8,7 +8,7 @@ export const site = {
   location: 'India',
   timeZone: 'Asia/New Dehli',
   timeZoneLabel: 'IST',
-  url: 'https://aitezaz.xyz',
+  url: 'https://ayushsengardev.vercel.app/',
   tagline: 'Full Stack Developer crafting fast, expressive web experiences.',
   roles: [
     'Full Stack Developer',

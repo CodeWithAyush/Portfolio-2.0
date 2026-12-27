@@ -3,8 +3,8 @@
  * Copyright (c) 2026 Ayush Sengar. All rights reserved.
  * Licensed under the MIT License. See LICENSE in the project root for license information.
  * Project: Portfolio
- * Author: Ayush Sengar (aitezazdev)
- * Website: https://aitezaz.xyz
+ * Author: Ayush Sengar (ayushsengardev)
+ * Website: https://ayushsengardev.vercel.app/
  */
 
 import { Geist, Geist_Mono, Space_Grotesk, Instrument_Serif } from 'next/font/google';
