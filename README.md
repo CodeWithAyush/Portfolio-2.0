@@ -1,6 +1,6 @@
 # Portfolio
 
-The personal portfolio of [**Ayush Sengar**](hhttps://github.com/CodeWithAyush). Built with Next.js 15, GSAP, and Lenis, it features scroll-driven animations, animated page transitions, smooth scrolling, and a working contact form.
+The personal portfolio of [**Ayush Sengar**](https://github.com/CodeWithAyush). Built with Next.js 15, GSAP, and Lenis, it features scroll-driven animations, animated page transitions, smooth scrolling, and a working contact form.
 
 **Live Site:** [ayushsengardev](https://ayushsengardev.vercel.app/)
 
